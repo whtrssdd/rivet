@@ -12,3 +12,6 @@ __pycache__/
 Thumbs.db
 outputs/
 results/
+dataset/
+*.csv
+!examples/*.csv
