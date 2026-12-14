@@ -49,11 +49,3 @@ Tidak perlu menjalankan `Activate.ps1`, sehingga tidak terkena pembatasan execut
 ## Status
 
 Sprint 1: prototype dasar. Hasil uji pada dataset kelompok dan screenshot disiapkan terpisah untuk laporan. Tidak mengklaim ROBIN maupun algoritma DWT-DCT sebagai invensi baru.
-
-## Tim
-
-Kelompok 2, Sistem Multimedia. Tambahkan nama dan kontribusi anggota berdasarkan kesepakatan tim sebelum publikasi.
-
-## Lisensi
-
-Belum ditentukan. Seluruh anggota dan pihak kampus yang relevan perlu menyepakati lisensi dan kepemilikan sebelum repository dibuat publik. Jangan mengunggah dataset berhak cipta atau secret key asli.
