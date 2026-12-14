@@ -1,4 +1,4 @@
-"""RIVET Sprint 1: blind DWT-DCT watermarking baseline, CPU-only."""
+"""RIVET Sprint 2: blind DWT-DCT watermarking baseline, CPU-only."""
 import hashlib
 import io
 import numpy as np
@@ -127,3 +127,12 @@ def png_bytes(image):
     buffer = io.BytesIO()
     image.save(buffer, format='PNG')
     return buffer.getvalue()
+
+
+def packet_bits(message):
+    return _bits(_packet(message))
+
+
+def extract_raw_bits(image, key, count):
+    ll, _, _ = _dwt(_ycc(np.asarray(image.convert('RGB')))[:, :, 0])
+    return _read_bits(ll, key, count)
